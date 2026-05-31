@@ -1,13 +1,13 @@
 {
-  "name": "openclaw",
+  "name": "clawforge",
   "module": "index.ts",
   "type": "module",
   "private": true,
   "scripts": {
-    "openclaw": "bun index.ts"
+    "clawforge": "bun index.ts"
   },
   "bin": {
-    "openclaw": "./index.ts"
+    "clawforge": "./index.ts"
   },
   "devDependencies": {
     "@types/bun": "latest"

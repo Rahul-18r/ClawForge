@@ -6,8 +6,8 @@ import { runWakeup } from "./tui/wakeup";
 const program = new Command();
 
 program
-  .name("opencodeclaw-build")
-  .description("Opencodeclaw cli yt")
+  .name("clawforge")
+  .description("ClawForge CLI")
   .version("0.0.1");
 
 program

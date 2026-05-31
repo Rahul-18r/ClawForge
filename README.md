@@ -1,6 +1,6 @@
-# OpenClaw
+# ClawForge
 
-OpenClaw is a Bun-based command line and terminal UI assistant that can work in multiple modes. It starts from a banner-driven wakeup screen, then lets you choose between CLI workflows or a Telegram-oriented flow.
+ClawForge is a Bun-based command line and terminal UI assistant that can work in multiple modes. It starts from a banner-driven wakeup screen, then lets you choose between CLI workflows or a Telegram-oriented flow.
 
 ## What it does
 
@@ -33,10 +33,10 @@ If you plan to use Telegram mode, you will also need the Telegram-related creden
 
 ## Running the app
 
-The package exposes an `openclaw` binary and a `wakeup` command.
+The package exposes a `clawforge` binary and a `wakeup` command.
 
 ```bash
-bun run openclaw wakeup
+bun run clawforge wakeup
 ```
 
 If you prefer to run the entry file directly:
@@ -75,7 +75,7 @@ bun index.ts wakeup
 
 ```bash
 bun install
-bun run openclaw wakeup
+bun run clawforge wakeup
 ```
 
 ## Status

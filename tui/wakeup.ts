@@ -29,9 +29,9 @@ function printBannerWithShadow(ascii: string) {
 export async function runWakeup() {
     let ascii:string;
     try {
-        ascii = figlet.textSync("codeclaw" , {font:BANNER_FONT})
+        ascii = figlet.textSync("ClawForge" , {font:BANNER_FONT})
     } catch (error) {
-        ascii = figlet.textSync("codeclaw" , {font:"Standard"})
+        ascii = figlet.textSync("ClawForge" , {font:"Standard"})
     }
 
     printBannerWithShadow(ascii)
